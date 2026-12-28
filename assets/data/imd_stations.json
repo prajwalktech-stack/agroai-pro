@@ -1,0 +1,29 @@
+[
+  {
+    "id": "imd_station_1",
+    "name": "IMD Weather Station Bangalore",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "HAL Airport Road, Bangalore",
+    "opening_hours": "24 hours",
+    "type": "weather_station"
+  },
+  {
+    "id": "imd_station_2",
+    "name": "IMD Weather Station Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "Meenambakkam, Chennai",
+    "opening_hours": "24 hours", 
+    "type": "weather_station"
+  },
+  {
+    "id": "imd_station_3",
+    "name": "IMD Weather Station Pune",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "address": "Shivajinagar, Pune",
+    "opening_hours": "24 hours",
+    "type": "weather_station"
+  }
+]

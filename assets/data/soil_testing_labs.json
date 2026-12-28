@@ -1,0 +1,38 @@
+[
+  {
+    "id": "testing_1",
+    "name": "SoilTech Laboratories",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "45 Research Park, Bangalore",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "type": "soil_testing_lab",
+    "phone": "+91 80 8246 9135",
+    "rating": 4.8,
+    "reviews": 64
+  },
+  {
+    "id": "testing_2",
+    "name": "AgroAnalytics Lab",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "67 Science Street, Electronic City",
+    "opening_hours": "Mo-Sa 08:30-18:00",
+    "type": "soil_testing_lab",
+    "phone": "+91 80 9357 0246",
+    "rating": 4.9,
+    "reviews": 71
+  },
+  {
+    "id": "testing_3",
+    "name": "FarmTest Solutions",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "89 Agricultural Research Road, Chennai",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "type": "soil_testing_lab",
+    "phone": "+91 44 0468 1357",
+    "rating": 4.7,
+    "reviews": 48
+  }
+]

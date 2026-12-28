@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pest_store_1",
+    "name": "AgroGuard Pesticide Center",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "123 Chemical Street, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "type": "pesticide_store",
+    "phone": "+91 80 1234 5678",
+    "rating": 4.6,
+    "reviews": 28
+  },
+  {
+    "id": "pest_store_2",
+    "name": "CropCare Solutions",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "45 Protection Road, Electronic City",
+    "opening_hours": "Mo-Sa 07:30-20:00",
+    "type": "pesticide_store",
+    "phone": "+91 80 2345 6789",
+    "rating": 4.8,
+    "reviews": 35
+  },
+  {
+    "id": "pest_store_3",
+    "name": "BioShield Agrochemicals",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "67 Pest Control Lane, Chennai",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "pesticide_store",
+    "phone": "+91 44 3456 7890",
+    "rating": 4.5,
+    "reviews": 22
+  }
+]

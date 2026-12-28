@@ -1,0 +1,38 @@
+[
+  {
+    "id": "organic_1",
+    "name": "Nature's Best Organic Store",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "78 Organic Lane, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "type": "organic_store",
+    "phone": "+91 80 7890 1234",
+    "rating": 4.9,
+    "reviews": 56
+  },
+  {
+    "id": "organic_2",
+    "name": "EcoFarm Organics",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "23 Green Valley Road, Electronic City",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "type": "organic_store",
+    "phone": "+91 80 8901 2345",
+    "rating": 4.7,
+    "reviews": 44
+  },
+  {
+    "id": "organic_3",
+    "name": "BioNatural Products",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "91 Sustainable Street, Chennai",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "organic_store",
+    "phone": "+91 44 9012 3456",
+    "rating": 4.8,
+    "reviews": 33
+  }
+]

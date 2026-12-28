@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tools_1",
+    "name": "FarmTool Express",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "56 Implement Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "type": "farm_tools",
+    "phone": "+91 80 2468 0135",
+    "rating": 4.5,
+    "reviews": 52
+  },
+  {
+    "id": "tools_2",
+    "name": "Agri Hardware Store",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "78 Hand Tool Street, Electronic City",
+    "opening_hours": "Mo-Sa 07:30-20:00",
+    "type": "farm_tools",
+    "phone": "+91 80 3579 1246",
+    "rating": 4.6,
+    "reviews": 43
+  },
+  {
+    "id": "tools_3",
+    "name": "Rural Equipment Hub",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "90 Agricultural Tools Lane, Chennai",
+    "opening_hours": "Mo-Sa 08:30-18:30",
+    "type": "farm_tools",
+    "phone": "+91 44 4680 2357",
+    "rating": 4.4,
+    "reviews": 34
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "machinery_1",
+    "name": "Tractor World",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "Industrial Area, Phase 2, Bangalore",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "machinery_store",
+    "phone": "+91 80 1111 2222",
+    "rating": 4.5,
+    "reviews": 25
+  },
+  {
+    "id": "machinery_2",
+    "name": "Mahindra Tractor Dealer",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "Main Road, Electronic City",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "type": "machinery_store",
+    "phone": "+91 80 2222 3333",
+    "rating": 4.7,
+    "reviews": 40
+  },
+  {
+    "id": "machinery_3",
+    "name": "Farm Equipment Centre",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "Agricultural Equipment Market, Chennai",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "type": "machinery_store",
+    "phone": "+91 44 3333 4444",
+    "rating": 4.3,
+    "reviews": 18
+  }
+]

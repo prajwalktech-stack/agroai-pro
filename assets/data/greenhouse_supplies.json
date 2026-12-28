@@ -1,0 +1,38 @@
+[
+  {
+    "id": "greenhouse_1",
+    "name": "GrowHouse Supplies",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "23 Protected Cultivation Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "type": "greenhouse_supplies",
+    "phone": "+91 80 7913 5680",
+    "rating": 4.7,
+    "reviews": 41
+  },
+  {
+    "id": "greenhouse_2",
+    "name": "PolyHouse Pro",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "45 Climate Control Street, Whitefield",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "greenhouse_supplies",
+    "phone": "+91 80 8024 6791",
+    "rating": 4.8,
+    "reviews": 37
+  },
+  {
+    "id": "greenhouse_3",
+    "name": "Controlled Environment Systems",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "67 Hydroponic Lane, Chennai",
+    "opening_hours": "Mo-Sa 08:30-17:30",
+    "type": "greenhouse_supplies",
+    "phone": "+91 44 9135 7802",
+    "rating": 4.6,
+    "reviews": 26
+  }
+]

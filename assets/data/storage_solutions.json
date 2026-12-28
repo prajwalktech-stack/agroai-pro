@@ -1,0 +1,38 @@
+[
+  {
+    "id": "storage_1",
+    "name": "GrainGuard Storage Solutions",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "12 Silo Street, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "type": "storage_solutions",
+    "phone": "+91 80 5913 6802",
+    "rating": 4.7,
+    "reviews": 38
+  },
+  {
+    "id": "storage_2",
+    "name": "Warehouse Pro Systems",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "34 Storage Complex Road, Whitefield",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "type": "storage_solutions",
+    "phone": "+91 80 6024 7913",
+    "rating": 4.5,
+    "reviews": 29
+  },
+  {
+    "id": "storage_3",
+    "name": "CropSafe Storage",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "56 Preservation Lane, Chennai",
+    "opening_hours": "Mo-Sa 08:30-17:30",
+    "type": "storage_solutions",
+    "phone": "+91 44 7135 8024",
+    "rating": 4.6,
+    "reviews": 31
+  }
+]

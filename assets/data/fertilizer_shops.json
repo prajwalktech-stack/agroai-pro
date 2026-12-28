@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fert_store_1",
+    "name": "Sree Ram Agro traders",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "Katha No 305 H B Road handpost, Yarahalli kaval handpost",
+    "opening_hours": "Mo-Sa 07:00-19:00",
+    "type": "fertilizer_store",
+    "phone": "089718 78795",
+    "rating": 5.0,
+    "reviews": 10
+  },
+  {
+    "id": "fert_store_2",
+    "name": "MYTECH AGRO",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "SH 33, Heggadadevarakote",
+    "opening_hours": "24 hours",
+    "type": "fertilizer_store",
+    "phone": "+91 80 2345 6789",
+    "rating": 4.9,
+    "reviews": 7
+  },
+  {
+    "id": "fert_store_3",
+    "name": "Akshaya Agro Sales Pvt Ltd",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "167/2, Ram Vilas Road, Rajarajeshwari Nagar",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "fertilizer_store",
+    "phone": "+91 44 3456 7890",
+    "rating": 4.6,
+    "reviews": 16
+  },
+  {
+    "id": "fert_store_4",
+    "name": "Praveen Agro Agencies",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "address": "Heggavadi cross Mysore main road, Karnataka",
+    "opening_hours": "Mo-Sa 08:30-20:00",
+    "type": "fertilizer_store",
+    "phone": "096203 83912",
+    "rating": 4.7,
+    "reviews": 15
+  },
+  {
+    "id": "fert_store_5",
+    "name": "Tolshi Organics Private Limited",
+    "lat": 12.8716,
+    "lon": 77.6946,
+    "address": "Tolshi organics Private limited, near Handpost Road",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "manufacturer",
+    "phone": "+91 80 5678 9012",
+    "rating": 4.9,
+    "reviews": 50
+  }
+]

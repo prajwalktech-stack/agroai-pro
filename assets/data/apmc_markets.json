@@ -1,0 +1,32 @@
+[
+  {
+    "id": "apmc_1",
+    "name": "Bangalore APMC Market",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "Yeshwantpur APMC Market, Bangalore",
+    "opening_hours": "Mo-Sa 05:00-18:00",
+    "type": "wholesale_market",
+    "phone": "+91 80 7777 8888"
+  },
+  {
+    "id": "apmc_2",
+    "name": "KR Market",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "Krishnarajendra Market, Bangalore",
+    "opening_hours": "Mo-Su 04:00-20:00",
+    "type": "wholesale_market",
+    "phone": "+91 80 8888 9999"
+  },
+  {
+    "id": "apmc_3",
+    "name": "Chennai Koyambedu Market",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "Koyambedu Wholesale Market Complex, Chennai",
+    "opening_hours": "Mo-Su 03:00-19:00",
+    "type": "wholesale_market",
+    "phone": "+91 44 9999 0000"
+  }
+]

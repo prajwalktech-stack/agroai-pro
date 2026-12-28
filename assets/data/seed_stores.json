@@ -1,0 +1,38 @@
+[
+  {
+    "id": "seed_store_1",
+    "name": "Premium Seeds Centre",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "Seeds Market, KR Market, Bangalore",
+    "opening_hours": "Mo-Sa 07:00-19:00",
+    "type": "seed_store",
+    "phone": "+91 80 4444 5555",
+    "rating": 4.8,
+    "reviews": 35
+  },
+  {
+    "id": "seed_store_2",
+    "name": "Hybrid Seeds Emporium",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "Agricultural College Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "type": "seed_store",
+    "phone": "+91 80 5555 6666",
+    "rating": 4.6,
+    "reviews": 22
+  },
+  {
+    "id": "seed_store_3",
+    "name": "Organic Seed House",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "Koyambedu Market, Chennai",
+    "opening_hours": "Mo-Su 06:00-20:00",
+    "type": "seed_store",
+    "phone": "+91 44 6666 7777",
+    "rating": 4.9,
+    "reviews": 45
+  }
+]

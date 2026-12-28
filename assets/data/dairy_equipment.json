@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dairy_1",
+    "name": "MilkTech Dairy Equipment",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "45 Dairy Farm Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "type": "dairy_equipment",
+    "phone": "+91 80 1357 2468",
+    "rating": 4.6,
+    "reviews": 29
+  },
+  {
+    "id": "dairy_2",
+    "name": "CreamLine Solutions",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "67 Milking Machine Street, Whitefield",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "type": "dairy_equipment",
+    "phone": "+91 80 2468 1357",
+    "rating": 4.5,
+    "reviews": 21
+  },
+  {
+    "id": "dairy_3",
+    "name": "DairyPro Equipment Hub",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "89 Cattle Care Lane, Chennai",
+    "opening_hours": "Mo-Sa 08:30-17:30",
+    "type": "dairy_equipment",
+    "phone": "+91 44 3579 2468",
+    "rating": 4.7,
+    "reviews": 36
+  }
+]

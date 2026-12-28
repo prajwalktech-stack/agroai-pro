@@ -1,0 +1,38 @@
+[
+  {
+    "id": "irrigation_1",
+    "name": "AquaFlow Irrigation Systems",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "89 Water Management Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:30-19:30",
+    "type": "irrigation_store",
+    "phone": "+91 80 4567 8901",
+    "rating": 4.7,
+    "reviews": 42
+  },
+  {
+    "id": "irrigation_2",
+    "name": "Drip Tech Solutions",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "34 Sprinkler Street, Whitefield",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "type": "irrigation_store",
+    "phone": "+91 80 5678 9012",
+    "rating": 4.5,
+    "reviews": 31
+  },
+  {
+    "id": "irrigation_3",
+    "name": "HydroMax Equipment",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "56 Pump House Road, Chennai",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "type": "irrigation_store",
+    "phone": "+91 44 6789 0123",
+    "rating": 4.8,
+    "reviews": 38
+  }
+]

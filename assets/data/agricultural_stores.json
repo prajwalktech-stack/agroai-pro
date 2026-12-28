@@ -1,0 +1,42 @@
+[
+  {
+    "id": "agri_store_1",
+    "name": "Green Valley Agricultural Store",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "123 Main Street, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "type": "agricultural_store",
+    "phone": "+91 80 1234 5678"
+  },
+  {
+    "id": "agri_store_2", 
+    "name": "Farm Fresh Supplies",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "45 Market Road, Whitefield",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "type": "agricultural_store",
+    "phone": "+91 80 2345 6789"
+  },
+  {
+    "id": "agri_store_3",
+    "name": "Krishi Kendra",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "67 Agricultural Lane, Chennai",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "type": "agricultural_store",
+    "phone": "+91 44 3456 7890"
+  },
+  {
+    "id": "agri_store_4",
+    "name": "Organic Farm Supplies",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "address": "89 Pune Road, Pune",
+    "opening_hours": "Mo-Sa 08:30-20:30",
+    "type": "agricultural_store",
+    "phone": "+91 20 4567 8901"
+  }
+]

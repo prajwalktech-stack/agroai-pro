@@ -1,0 +1,38 @@
+[
+  {
+    "id": "poultry_1",
+    "name": "ChickTech Poultry Equipment",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "34 Poultry Farm Road, Bangalore",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "type": "poultry_equipment",
+    "phone": "+91 80 4680 1357",
+    "rating": 4.5,
+    "reviews": 24
+  },
+  {
+    "id": "poultry_2",
+    "name": "EggCellent Solutions",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "56 Hatchery Lane, Electronic City",
+    "opening_hours": "Mo-Sa 07:30-19:30",
+    "type": "poultry_equipment",
+    "phone": "+91 80 5791 3468",
+    "rating": 4.6,
+    "reviews": 32
+  },
+  {
+    "id": "poultry_3",
+    "name": "BirdCare Equipment",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "78 Broiler Street, Chennai",
+    "opening_hours": "Mo-Sa 08:30-18:30",
+    "type": "poultry_equipment",
+    "phone": "+91 44 6802 4579",
+    "rating": 4.4,
+    "reviews": 18
+  }
+]

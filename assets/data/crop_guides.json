@@ -1,0 +1,124 @@
+{
+  "tomato": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Sandy loam with good drainage is ideal.", "Apply 20 t/ha compost before transplanting."]},
+      {"title": "Planting", "items": ["Transplant at 4-6 leaf stage.", "Maintain 60 x 45 cm spacing."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply 25% of N, full P and K as per test."},
+      {"stage": "Top-dress", "rec": "Split N at 30 and 60 DAT (use urea or organic N)."}
+    ],
+    "irrigation": [
+      {"stage": "Vegetative", "freq": "Every 5 days", "amount": "Drip: 2 L/hr per emitter"},
+      {"stage": "Flowering", "freq": "Every 3 days", "amount": "Maintain moisture; avoid waterlogging."}
+    ]
+  },
+  "paddy": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Puddle and level fields for transplanted rice.", "Use well-leveled plots to maintain uniform water depth."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply P and K based on soil test; split N."}
+    ],
+    "irrigation": [
+      {"stage": "Tillering", "freq": "Maintain 2-5 cm water depth", "amount": "Flood irrigation"}
+    ]
+  },
+  "maize": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Well-drained loam soils are suitable.", "Incorporate compost before sowing."]},
+      {"title": "Planting", "items": ["Sow at recommended seed rate; maintain row spacing.", "Use certified seeds for higher yields."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply 60 kg N/ha, P and K as per soil test."}
+    ],
+    "irrigation": [
+      {"stage": "Vegetative", "freq": "Every 7 days", "amount": "Supplemental irrigation; avoid waterlogging."}
+    ],
+    "npk": {"N": 120, "P": 60, "K": 40}
+  },
+  "wheat": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Prepare a fine seedbed; incorporate FYM.", "Ensure good seed-soil contact."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply 80-100 kg N/ha basis and P,K as per test."}
+    ],
+    "irrigation": [
+      {"stage": "Tillering", "freq": "Every 10 days", "amount": "Irrigate based on soil moisture."}
+    ],
+    "npk": {"N": 100, "P": 40, "K": 30}
+  },
+  "cotton": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Deep ploughing recommended in black soils.", "Maintain good drainage."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply P and K as recommended; split N during growth."}
+    ],
+    "irrigation": [
+      {"stage": "Flowering", "freq": "Every 7 days", "amount": "Irrigate to avoid moisture stress."}
+    ],
+    "npk": {"N": 80, "P": 50, "K": 40}
+  },
+  "sugarcane": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Deep fertile soils with good water retention preferred.", "Apply organic matter."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply N in split doses; follow local recommendations for P and K."}
+    ],
+    "irrigation": [
+      {"stage": "Growth", "freq": "Every 5-7 days", "amount": "Maintain adequate moisture for rapid growth."}
+    ],
+    "npk": {"N": 150, "P": 40, "K": 120}
+  },
+  "banana": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Provide organic-rich soils and good drainage.", "Apply compost and mulch to conserve moisture."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply NPK as per bunch size; split applications recommended."}
+    ],
+    "irrigation": [
+      {"stage": "Growth", "freq": "Every 3-5 days", "amount": "Maintain soil moisture; avoid drought stress."}
+    ],
+    "npk": {"N": 200, "P": 60, "K": 300}
+  },
+  "potato": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Loose, well-drained soils; incorporate FYM.", "Avoid waterlogged areas."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply P and K as per test; N in split doses."}
+    ],
+    "irrigation": [
+      {"stage": "Tuber formation", "freq": "Every 4-7 days", "amount": "Keep soil moist during bulking."}
+    ],
+    "npk": {"N": 120, "P": 60, "K": 150}
+  },
+  "chickpea": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Well-drained loamy soils preferred; inoculate seeds with rhizobia where needed.", "Conserve soil moisture."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply phosphorus as per test; minimal N if biological fixation is effective."}
+    ],
+    "irrigation": [
+      {"stage": "Flowering", "freq": "Every 10-14 days", "amount": "Provide moisture during pod fill."}
+    ],
+    "npk": {"N": 20, "P": 40, "K": 30}
+  },
+  "groundnut": {
+    "guidance": [
+      {"title": "Soil Preparation", "items": ["Light sandy loam soils with good drainage preferred.", "Use rhizobial inoculants for better fixation."]}
+    ],
+    "fertilizer": [
+      {"stage": "Basal", "rec": "Apply P and K per soil test; modest N if needed."}
+    ],
+    "irrigation": [
+      {"stage": "Pod filling", "freq": "Every 7-10 days", "amount": "Maintain even moisture during pegging and pod fill."}
+    ],
+    "npk": {"N": 30, "P": 40, "K": 40}
+  }
+}

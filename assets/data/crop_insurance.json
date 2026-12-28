@@ -1,0 +1,38 @@
+[
+  {
+    "id": "insurance_1",
+    "name": "CropShield Insurance",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "address": "78 Insurance Plaza, Bangalore",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "type": "crop_insurance",
+    "phone": "+91 80 1579 3682",
+    "rating": 4.5,
+    "reviews": 127
+  },
+  {
+    "id": "insurance_2",
+    "name": "AgriSecure Services",
+    "lat": 12.9352,
+    "lon": 77.6245,
+    "address": "23 Financial District, Electronic City",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "type": "crop_insurance",
+    "phone": "+91 80 2690 4713",
+    "rating": 4.6,
+    "reviews": 89
+  },
+  {
+    "id": "insurance_3",
+    "name": "FarmGuard Insurance",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "address": "45 Protection Street, Chennai",
+    "opening_hours": "Mo-Sa 09:30-17:30",
+    "type": "crop_insurance",
+    "phone": "+91 44 3701 5824",
+    "rating": 4.4,
+    "reviews": 96
+  }
+]
