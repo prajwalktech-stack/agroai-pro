@@ -1,0 +1,164 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter pub get; flutter analyze",
+			"group": "build"
+		},
+		{
+			"label": "flutter-add-speech",
+			"type": "shell",
+			"command": "flutter pub add speech_to_text:^7.3.0",
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-test-gps-guard",
+			"type": "shell",
+			"command": "flutter test test/gps_state_guard_test.dart",
+			"problemMatcher": [
+				"$dart-test"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-test-all",
+			"type": "shell",
+			"command": "flutter test",
+			"problemMatcher": [
+				"$dart-test"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze-home",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart-analyze"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze-home",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart-analyze"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze-auth",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart-analyze"
+			],
+			"group": "build"
+		},
+		{
+			"label": "flutter-analyze-home",
+			"type": "shell",
+			"command": "flutter analyze",
+			"problemMatcher": [
+				"$dart-analyze"
+			],
+			"group": "build"
+		},
+		{
+			"label": "clean-and-build-apk",
+			"type": "shell",
+			"command": "flutter clean; flutter build apk --release",
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "clean-and-build-apk",
+			"type": "shell",
+			"command": "flutter clean; flutter build apk --release",
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

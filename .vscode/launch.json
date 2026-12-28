@@ -1,0 +1,41 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "AgroAI Pro",
+			"request": "launch",
+			"type": "dart",
+			"program": "lib/main.dart"
+		},
+		{
+			"name": "AgroAI Pro (Chrome)",
+			"request": "launch",
+			"type": "dart",
+			"program": "lib/main.dart",
+			"args": [
+				"-d",
+				"chrome"
+			]
+		},
+		{
+			"name": "AgroAI Pro (Edge)",
+			"request": "launch",
+			"type": "dart",
+			"program": "lib/main.dart",
+			"args": [
+				"-d",
+				"edge"
+			]
+		},
+		{
+			"name": "AgroAI Pro (Windows)",
+			"request": "launch",
+			"type": "dart",
+			"program": "lib/main.dart",
+			"args": [
+				"-d",
+				"windows"
+			]
+		}
+	]
+}
