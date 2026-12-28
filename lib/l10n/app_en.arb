@@ -1,0 +1,699 @@
+{
+  "@@locale": "en",
+  "appTitle": "AgroAI Pro",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "tabHome": "Home",
+  "@tabHome": {
+    "description": "Bottom nav: Home tab"
+  },
+  "tabAssistant": "AI Assistant",
+  "@tabAssistant": {
+    "description": "Bottom nav: AI Assistant tab"
+  },
+  "tabMarketplace": "Marketplace",
+  "@tabMarketplace": {
+    "description": "Bottom nav: Marketplace tab"
+  },
+  "tabAnalytics": "Analytics",
+  "@tabAnalytics": {
+    "description": "Bottom nav: Analytics tab"
+  },
+  "tabCommunity": "Community",
+  "@tabCommunity": {
+    "description": "Bottom nav: Community tab"
+  },
+  "tabKnowledge": "Knowledge Hub",
+  "@tabKnowledge": {
+    "description": "Bottom nav: Knowledge tab"
+  },
+  "tabProfile": "Profile",
+  "@tabProfile": {
+    "description": "Bottom nav: Profile tab"
+  },
+  "homeWelcome": "Smart Farming for Modern Farmers",
+  "@homeWelcome": {
+    "description": "Welcome text on home screen"
+  },
+  "moduleUserProfiles": "User Profiles & Farm Management",
+  "@moduleUserProfiles": {
+    "description": "Module card: user profiles"
+  },
+  "moduleAIDisease": "AI Plant Disease Detection",
+  "@moduleAIDisease": {
+    "description": "Module card: AI disease detection"
+  },
+  "moduleAICropAdvisory": "AI Crop Advisory",
+  "@moduleAICropAdvisory": {
+    "description": "Module card: AI crop advisory"
+  },
+  "moduleSoilHealth": "Soil Health & Fertility",
+  "@moduleSoilHealth": {
+    "description": "Module card: Soil health"
+  },
+  "moduleWeather": "Weather Intelligence",
+  "@moduleWeather": {
+    "description": "Module card: Weather intelligence"
+  },
+  "moduleDiary": "Crop Diary & Task Manager",
+  "@moduleDiary": {
+    "description": "Module card: Crop diary"
+  },
+  "moduleAIGrowth": "AI Crop Growth Dashboard",
+  "@moduleAIGrowth": {
+    "description": "Module card: AI growth dashboard"
+  },
+  "modulePestForecast": "Pest & Disease Forecasting",
+  "@modulePestForecast": {
+    "description": "Module card: Pest forecast"
+  },
+  "moduleFarmAnalytics": "Farm Analytics & Yield Prediction",
+  "@moduleFarmAnalytics": {
+    "description": "Module card: Farm analytics"
+  },
+  "moduleMarketplace": "Marketplace & Supply Chain",
+  "@moduleMarketplace": {
+    "description": "Module card: Marketplace"
+  },
+  "moduleIrrigation": "Smart Irrigation & IoT",
+  "@moduleIrrigation": {
+    "description": "Module card: Smart irrigation"
+  },
+  "moduleFinance": "Finance & Insurance",
+  "@moduleFinance": {
+    "description": "Module card: Finance & insurance"
+  },
+  "moduleCommunity": "Community & Expert Q&A",
+  "@moduleCommunity": {
+    "description": "Module card: Community & Q&A"
+  },
+  "moduleGovtSchemes": "Govt Schemes & Subsidies",
+  "@moduleGovtSchemes": {
+    "description": "Module card: Government schemes"
+  },
+  "moduleOffline": "Offline Mode",
+  "@moduleOffline": {
+    "description": "Module card: Offline mode"
+  },
+  "moduleAIChatbot": "AI Chatbot (AgroAI Assistant)",
+  "@moduleAIChatbot": {
+    "description": "Module card: AI chatbot"
+  },
+  "moduleSmartNotifications": "Smart Notifications",
+  "@moduleSmartNotifications": {
+    "description": "Module card: Smart notifications"
+  },
+  "moduleGardening": "Gardening & Home Farming Assistant",
+  "@moduleGardening": {
+    "description": "Module card: Gardening assistant"
+  },
+  "moduleResearchEducation": "AI Research & Education Hub",
+  "@moduleResearchEducation": {
+    "description": "Module card: Research & education"
+  },
+  "modulePlantKnowledge": "Plant Knowledge, Uses & Market Hub",
+  "@modulePlantKnowledge": {
+    "description": "Module card: Plant knowledge hub"
+  },
+  "addressLabel": "Address",
+  "@addressLabel": {
+    "description": "Profile/address form section heading"
+  },
+  "useMyLocation": "Use my location",
+  "@useMyLocation": {
+    "description": "Button to auto-fill location"
+  },
+  "stateLabel": "State",
+  "@stateLabel": {
+    "description": "State field label"
+  },
+  "districtLabel": "District",
+  "@districtLabel": {
+    "description": "District field label"
+  },
+  "cityLabel": "City",
+  "@cityLabel": {
+    "description": "City field label"
+  },
+  "pinCodeLabel": "PIN code",
+  "@pinCodeLabel": {
+    "description": "PIN code field label"
+  },
+  "detectAgain": "Detect again",
+  "@detectAgain": {
+    "description": "Retry geolocation button label"
+  },
+  "authPhoneSignInTitle": "Phone Sign In",
+  "@authPhoneSignInTitle": {
+    "description": "Auth screen title for phone sign in"
+  },
+  "authEmailSignInTitle": "Email Sign In",
+  "@authEmailSignInTitle": {
+    "description": "Auth screen title for email sign in"
+  },
+  "authEmailSignUpTitle": "Email Sign Up",
+  "@authEmailSignUpTitle": {
+    "description": "Auth screen title for email registration"
+  },
+  "roleSelectTitle": "Select Your Role",
+  "@roleSelectTitle": {
+    "description": "Title for role selection screen"
+  },
+  "roleFarmerOption": "Farmer",
+  "@roleFarmerOption": {
+    "description": "Role option: Farmer"
+  },
+  "roleStudentResearcherOption": "Student / Researcher",
+  "@roleStudentResearcherOption": {
+    "description": "Role option: Student or Researcher"
+  },
+  "roleChipFarmer": "Farmer",
+  "@roleChipFarmer": {
+    "description": "Chip label shown in profile for farmer role"
+  },
+  "roleChipStudentResearcher": "Student/Researcher",
+  "@roleChipStudentResearcher": {
+    "description": "Chip label shown in profile for student/researcher role"
+  },
+  "roleChangeButton": "Change",
+  "@roleChangeButton": {
+    "description": "Button text to change current role"
+  },
+  "roleFarmerDescription": "Guided voice & speech assistance for easier use.",
+  "@roleFarmerDescription": {
+    "description": "Description under farmer option"
+  },
+  "roleStudentDescription": "Optimized for independent exploration. You can still turn Voice Assistant on later in Profile if you want audio help.",
+  "@roleStudentDescription": {
+    "description": "Description under student/researcher option"
+  },
+  "roleFarmerLine1": "Get AI-powered crop guidance and smart farming.",
+  "@roleFarmerLine1": {
+    "description": "Farmer card dynamic line 1"
+  },
+  "roleFarmerLine2": "Use voice commands for easy, hands-free farm support.",
+  "@roleFarmerLine2": {
+    "description": "Farmer card dynamic line 2"
+  },
+  "roleFarmerLine3": "Your AI farming partner for better yields and fewer risks.",
+  "@roleFarmerLine3": {
+    "description": "Farmer card dynamic line 3"
+  },
+  "roleFarmerLine4": "Smart tips, pest alerts, and market updates — powered by AI.",
+  "@roleFarmerLine4": {
+    "description": "Farmer card dynamic line 4"
+  },
+  "roleFarmerLine5": "Farming made simple with AI-driven voice assistance.",
+  "@roleFarmerLine5": {
+    "description": "Farmer card dynamic line 5"
+  },
+  "roleStudentLine1": "Unlock AI-powered agricultural insights for smarter research.",
+  "@roleStudentLine1": {
+    "description": "Student card dynamic line 1"
+  },
+  "roleStudentLine2": "Explore data-driven farming solutions with advanced AI tools.",
+  "@roleStudentLine2": {
+    "description": "Student card dynamic line 2"
+  },
+  "roleStudentLine3": "Leverage AgroAI Pro for cutting-edge agri research and innovation.",
+  "@roleStudentLine3": {
+    "description": "Student card dynamic line 3"
+  },
+  "roleStudentLine4": "AI-driven knowledge hub for students and agricultural researchers.",
+  "@roleStudentLine4": {
+    "description": "Student card dynamic line 4"
+  },
+  "roleStudentLine5": "Discover plant uses, market values, and research insights with AI.",
+  "@roleStudentLine5": {
+    "description": "Student card dynamic line 5"
+  },
+  "roleFarmerEmoji1": "🌾",
+  "@roleFarmerEmoji1": {
+    "description": "Farmer card emoji for line 1"
+  },
+  "roleFarmerEmoji2": "🎙️",
+  "@roleFarmerEmoji2": {
+    "description": "Farmer card emoji for line 2"
+  },
+  "roleFarmerEmoji3": "🤖",
+  "@roleFarmerEmoji3": {
+    "description": "Farmer card emoji for line 3"
+  },
+  "roleFarmerEmoji4": "🐞",
+  "@roleFarmerEmoji4": {
+    "description": "Farmer card emoji for line 4"
+  },
+  "roleFarmerEmoji5": "🧑‍🌾",
+  "@roleFarmerEmoji5": {
+    "description": "Farmer card emoji for line 5"
+  },
+  "roleStudentEmoji1": "🔬",
+  "@roleStudentEmoji1": {
+    "description": "Student card emoji for line 1"
+  },
+  "roleStudentEmoji2": "📊",
+  "@roleStudentEmoji2": {
+    "description": "Student card emoji for line 2"
+  },
+  "roleStudentEmoji3": "💡",
+  "@roleStudentEmoji3": {
+    "description": "Student card emoji for line 3"
+  },
+  "roleStudentEmoji4": "📚",
+  "@roleStudentEmoji4": {
+    "description": "Student card emoji for line 4"
+  },
+  "roleStudentEmoji5": "🌱",
+  "@roleStudentEmoji5": {
+    "description": "Student card emoji for line 5"
+  },
+  "roleContinueButton": "Continue",
+  "@roleContinueButton": {
+    "description": "Continue button label on role selection"
+  },
+  "profileRoleLabel": "User Role",
+  "@profileRoleLabel": {
+    "description": "Label for displaying user role in profile"
+  },
+  "profileChangeRole": "Change Role",
+  "@profileChangeRole": {
+    "description": "Button to change stored role"
+  },
+  "fieldDrawTitle": "Draw your field",
+  "@fieldDrawTitle": {
+    "description": "Bottom panel title while drawing field"
+  },
+  "fieldDrawAddPoints": "Tap on the map to add corners ({count} points)",
+  "@fieldDrawAddPoints": {
+    "description": "Instruction when fewer than 3 points",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fieldDrawRefine": "Tap more points to refine. Field size updates automatically.",
+  "@fieldDrawRefine": {
+    "description": "Instruction once polygon valid"
+  },
+  "fieldTooLarge": "Field too large. Please draw a smaller area.",
+  "@fieldTooLarge": {
+    "description": "Validation error: field exceeds size limit"
+  },
+  "fieldSelfIntersect": "Polygon self-intersects. Undo last points.",
+  "@fieldSelfIntersect": {
+    "description": "Validation error: self intersect"
+  },
+  "fieldCreatedCongrats": "Congratulations 🎉",
+  "@fieldCreatedCongrats": {
+    "description": "Sheet title after creating field"
+  },
+  "fieldCreatedMessage": "You created a field. You can now add a crop to unlock personalized insights.",
+  "@fieldCreatedMessage": {
+    "description": "Sheet body after creating field"
+  },
+  "goToField": "Go to your field",
+  "@goToField": {
+    "description": "Button to navigate to new field"
+  },
+  "renameField": "Rename field",
+  "@renameField": {
+    "description": "Dialog title to rename field"
+  },
+  "deleteField": "Delete field",
+  "@deleteField": {
+    "description": "Dialog title to delete field"
+  },
+  "deleteFieldConfirm": "Are you sure you want to delete this field?",
+  "@deleteFieldConfirm": {
+    "description": "Delete field confirmation body"
+  },
+  "addCrop": "Add crop",
+  "@addCrop": {
+    "description": "Add crop button"
+  },
+  "changeCrop": "Change",
+  "@changeCrop": {
+    "description": "Change crop button"
+  },
+  "removeCrop": "Remove",
+  "@removeCrop": {
+    "description": "Remove crop button"
+  },
+  "fieldDetailTitle": "My field",
+  "@fieldDetailTitle": {
+    "description": "Title on field detail screen"
+  },
+  "cropLabel": "Crop",
+  "@cropLabel": {
+    "description": "Label for crop section header"
+  },
+  "nutrientQuantities": "Nutrient quantities",
+  "@nutrientQuantities": {
+    "description": "Section title nutrient quantities"
+  },
+  "seeInFertilizerCalculator": "See in fertilizer calculator",
+  "@seeInFertilizerCalculator": {
+    "description": "Button linking to fertilizer calculator"
+  },
+  "fertilizerPlan": "Fertilizer plan",
+  "@fertilizerPlan": {
+    "description": "Section title fertilizer plan"
+  },
+  "undo": "Undo",
+  "@undo": {
+    "description": "Undo last point"
+  },
+  "createField": "Create field",
+  "@createField": {
+    "description": "Button label create field"
+  },
+  "sprayAdvisory": "Spraying time",
+  "@sprayAdvisory": {
+    "description": "Section title for spraying advisory"
+  },
+  "advisoryRefresh": "Refresh advisory",
+  "@advisoryRefresh": {
+    "description": "Button to refresh spray advisory"
+  },
+  "optimal": "Optimal",
+  "@optimal": {
+    "description": "Advisory status optimal"
+  },
+  "moderate": "Moderate",
+  "@moderate": {
+    "description": "Advisory status moderate"
+  },
+  "unfavourable": "Unfavourable",
+  "@unfavourable": {
+    "description": "Advisory status unfavourable"
+  },
+  "advisoryLastUpdated": "Last updated {time}",
+  "@advisoryLastUpdated": {
+    "description": "Timestamp for advisory",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "authCreateAccountHeading": "Create your Account",
+  "@authCreateAccountHeading": {
+    "description": "Heading shown on sign up form"
+  },
+  "authWelcomeHeading": "Welcome to AgroAI Pro",
+  "@authWelcomeHeading": {
+    "description": "Heading shown on sign in form"
+  },
+  "authSignInSubtitleFarm": "Sign in to manage your farm",
+  "@authSignInSubtitleFarm": {
+    "description": "Subtitle under sign in heading"
+  },
+  "authSignUpButton": "Sign Up",
+  "@authSignUpButton": {
+    "description": "Sign up button label"
+  },
+  "authSignInButton": "Sign In",
+  "@authSignInButton": {
+    "description": "Sign in button label"
+  },
+  "authOtpSendButton": "Send OTP",
+  "@authOtpSendButton": {
+    "description": "Button label to send OTP"
+  },
+  "authOtpVerifyButton": "Verify OTP",
+  "@authOtpVerifyButton": {
+    "description": "Button label to verify OTP"
+  },
+  "authGoogleNotConfigured": "Google sign-in not configured",
+  "@authGoogleNotConfigured": {
+    "description": "Snackbar when Google sign in not set"
+  },
+  "authSignInWithGoogle": "Sign in with Google",
+  "@authSignInWithGoogle": {
+    "description": "Google sign in button"
+  },
+  "authSignInWithPhone": "Sign in with Phone",
+  "@authSignInWithPhone": {
+    "description": "Switch to phone sign in"
+  },
+  "authSignInWithEmail": "Sign in with Email",
+  "@authSignInWithEmail": {
+    "description": "Switch to email sign in"
+  },
+  "authToggleHaveAccount": "Already have an account?  Sign In",
+  "@authToggleHaveAccount": {
+    "description": "Toggle text to switch to sign in"
+  },
+  "authToggleNoAccount": "Need an account?  Sign Up",
+  "@authToggleNoAccount": {
+    "description": "Toggle text to switch to sign up"
+  },
+  "authVoiceAssistantInfoTooltip": "Voice Assistant Info",
+  "@authVoiceAssistantInfoTooltip": {
+    "description": "Tooltip for voice assistant info icon"
+  },
+  "authPlayPhoneHelpTooltip": "Play phone sign in help",
+  "@authPlayPhoneHelpTooltip": {
+    "description": "Tooltip to play phone sign in help audio"
+  },
+  "roleGetStartedIntro": "Choose how you want to get started with AgroAI Pro.",
+  "vaGetStartedTitle": "Get Started",
+  "@vaGetStartedTitle": {
+    "description": "Heading on voice assistant intro"
+  },
+  "vaDoNotShowIntro": "Do not show this introduction again",
+  "@vaDoNotShowIntro": {
+    "description": "Checkbox label to skip intro"
+  },
+  "vaEnableNow": "Enable now",
+  "@vaEnableNow": {
+    "description": "Label beside enable switch"
+  },
+  "vaPlayDemo": "Play Demo",
+  "@vaPlayDemo": {
+    "description": "Label for play demo button"
+  },
+  "vaContinueToSignIn": "Continue to Sign In",
+  "@vaContinueToSignIn": {
+    "description": "Label for continue button to sign in"
+  },
+  "sloganFarmer1": "Smart Farming Made Simple with Your Voice.",
+  "@sloganFarmer1": {
+    "description": "Farmer slogan line 1"
+  },
+  "sloganFarmerEmoji1": "🎯",
+  "@sloganFarmerEmoji1": {
+    "description": "Emoji for farmer slogan 1"
+  },
+  "sloganFarmer2": "Speak, and AgroAI Pro will guide you.",
+  "@sloganFarmer2": {
+    "description": "Farmer slogan line 2"
+  },
+  "sloganFarmerEmoji2": "🗣️",
+  "@sloganFarmerEmoji2": {
+    "description": "Emoji for farmer slogan 2"
+  },
+  "sloganFarmer3": "Farming help at your fingertips — no typing needed.",
+  "@sloganFarmer3": {
+    "description": "Farmer slogan line 3"
+  },
+  "sloganFarmerEmoji3": "🤝",
+  "@sloganFarmerEmoji3": {
+    "description": "Emoji for farmer slogan 3"
+  },
+  "sloganFarmer4": "Your digital farming partner, just a voice away.",
+  "@sloganFarmer4": {
+    "description": "Farmer slogan line 4"
+  },
+  "sloganFarmerEmoji4": "🤖",
+  "@sloganFarmerEmoji4": {
+    "description": "Emoji for farmer slogan 4"
+  },
+  "sloganFarmer5": "Get AI-powered crop guidance, pest detection, weather forecasts, and connect with fellow farmers across India.",
+  "@sloganFarmer5": {
+    "description": "Farmer slogan line 5 (detailed)"
+  },
+  "sloganFarmerEmoji5": "🌐",
+  "@sloganFarmerEmoji5": {
+    "description": "Emoji for farmer slogan 5"
+  },
+  "sloganStudent1": "Explore agriculture with data, knowledge, and insights.",
+  "@sloganStudent1": {
+    "description": "Student/Researcher slogan line 1"
+  },
+  "sloganStudentEmoji1": "🔎",
+  "@sloganStudentEmoji1": {
+    "description": "Emoji for student slogan 1"
+  },
+  "sloganStudent2": "For curious minds and future innovators.",
+  "@sloganStudent2": {
+    "description": "Student/Researcher slogan line 2"
+  },
+  "sloganStudentEmoji2": "💡",
+  "@sloganStudentEmoji2": {
+    "description": "Emoji for student slogan 2"
+  },
+  "sloganStudent3": "Your research companion for smarter agriculture.",
+  "@sloganStudent3": {
+    "description": "Student/Researcher slogan line 3"
+  },
+  "sloganStudentEmoji3": "📚",
+  "@sloganStudentEmoji3": {
+    "description": "Emoji for student slogan 3"
+  },
+  "sloganStudent4": "Discover, learn, and analyze with AgroAI Pro.",
+  "@sloganStudent4": {
+    "description": "Student/Researcher slogan line 4"
+  },
+  "sloganStudentEmoji4": "📈",
+  "@sloganStudentEmoji4": {
+    "description": "Emoji for student slogan 4"
+  },
+  "sloganGardening1": "Grow fresh herbs and vegetables at home.",
+  "@sloganGardening1": {
+    "description": "Home Gardening slogan line 1"
+  },
+  "sloganGardeningEmoji1": "🌱",
+  "@sloganGardeningEmoji1": {
+    "description": "Emoji for gardening slogan 1"
+  },
+  "sloganGardening2": "From kitchen garden to cooking pot.",
+  "@sloganGardening2": {
+    "description": "Home Gardening slogan line 2"
+  },
+  "sloganGardeningEmoji2": "🥗",
+  "@sloganGardeningEmoji2": {
+    "description": "Emoji for gardening slogan 2"
+  },
+  "sloganGardening3": "Your AI companion for home farming.",
+  "@sloganGardening3": {
+    "description": "Home Gardening slogan line 3"
+  },
+  "sloganGardeningEmoji3": "🤖",
+  "@sloganGardeningEmoji3": {
+    "description": "Emoji for gardening slogan 3"
+  },
+  "sloganGardening4": "Smart gardening tips for healthier plants.",
+  "@sloganGardening4": {
+    "description": "Home Gardening slogan line 4"
+  },
+  "sloganGardeningEmoji4": "💡",
+  "@sloganGardeningEmoji4": {
+    "description": "Emoji for gardening slogan 4"
+  },
+  "sloganGardening5": "Perfect for balcony, terrace, and small spaces.",
+  "@sloganGardening5": {
+    "description": "Home Gardening slogan line 5"
+  },
+  "sloganGardeningEmoji5": "🏡",
+  "@sloganGardeningEmoji5": {
+    "description": "Emoji for gardening slogan 5"
+  },
+  "roleGardeningLine1": "Watering schedules and care reminders",
+  "@roleGardeningLine1": {
+    "description": "Gardening role feature line 1"
+  },
+  "roleGardeningEmoji1": "💧",
+  "@roleGardeningEmoji1": {
+    "description": "Emoji for gardening role line 1"
+  },
+  "roleGardeningLine2": "Plant health tracking and diagnosis",
+  "@roleGardeningLine2": {
+    "description": "Gardening role feature line 2"
+  },
+  "roleGardeningEmoji2": "🌿",
+  "@roleGardeningEmoji2": {
+    "description": "Emoji for gardening role line 2"
+  },
+  "roleGardeningLine3": "Recipe-based planting suggestions",
+  "@roleGardeningLine3": {
+    "description": "Gardening role feature line 3"
+  },
+  "roleGardeningEmoji3": "🍳",
+  "@roleGardeningEmoji3": {
+    "description": "Emoji for gardening role line 3"
+  },
+  "roleGardeningLine4": "Growing guides for kitchen herbs",
+  "@roleGardeningLine4": {
+    "description": "Gardening role feature line 4"
+  },
+  "roleGardeningEmoji4": "📖",
+  "@roleGardeningEmoji4": {
+    "description": "Emoji for gardening role line 4"
+  },
+  "roleGardeningLine5": "Organic pest control methods",
+  "@roleGardeningLine5": {
+    "description": "Gardening role feature line 5"
+  },
+  "roleGardeningEmoji5": "🐛",
+  "@roleGardeningEmoji5": {
+    "description": "Emoji for gardening role line 5"
+  },
+  "homeGardeningWelcome": "Smart Home Gardening with AI Assistant",
+  "@homeGardeningWelcome": {
+    "description": "Welcome heading for home gardening dashboard"
+  },
+  "@roleGetStartedIntro": {
+    "description": "Intro paragraph on role selection"
+  },
+  "genericWelcomeApp": "Welcome to AgroAI Pro",
+  "@genericWelcomeApp": {
+    "description": "Generic welcome text"
+  },
+  "weatherTomorrow": "tomorrow",
+  "@weatherTomorrow": {
+    "description": "Label for tomorrow in weather UI"
+  },
+  "weatherUntil": "until {time}",
+  "@weatherUntil": {
+    "description": "Label: until <time>",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherUntilWithWeekday": "until {weekday} {time}",
+  "@weatherUntilWithWeekday": {
+    "description": "Label: until Fri 6 pm",
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherRestOfDay": "Rest of the day",
+  "@weatherRestOfDay": {
+    "description": "Label when status holds for rest of day"
+  },
+  "weatherSunrise": "Sunrise",
+  "@weatherSunrise": {
+    "description": "Sunrise label"
+  },
+  "weatherSunset": "Sunset",
+  "@weatherSunset": {
+    "description": "Sunset label"
+  },
+  "weatherRainNear": "Rain near {time}",
+  "@weatherRainNear": {
+    "description": "Rain near <time>",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherNoRainToday": "No rain today",
+  "@weatherNoRainToday": {
+    "description": "No rain expected today"
+  },
+  "tooltipRefresh": "Refresh",
+  "@tooltipRefresh": {
+    "description": "Generic refresh tooltip"
+  }
+}
