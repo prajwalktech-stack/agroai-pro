@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description"
+    content="AgroAI Pro - Advanced Agricultural Management System with AI-powered crop monitoring, field mapping, and farming insights.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="agroai_pro">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Google Sign-In Client ID for Web -->
+  <meta name="google-signin-client_id"
+    content="535189333622-s95leagq9iag138ufet8h0613bp68uqu.apps.googleusercontent.com">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <title>AgroAI Pro - Smart Farming Management System</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Hide reCAPTCHA badge -->
+  <style>
+    .grecaptcha-badge {
+      visibility: hidden;
+      opacity: 0;
+      display: none !important;
+    }
+  </style>
+
+  <!-- Google Maps JavaScript API will be loaded dynamically by maps_loader_web.dart using key from config.dart -->
+  <!-- Explicit Google Maps JavaScript API include (web). If you provide the script tag manually, the loader in maps_loader_web.dart will detect it and just poll until ready.
+       Replace YOUR_WEB_API_KEY below with a valid browser (HTTP referrer) restricted key that has the Maps JavaScript API enabled.
+       Added libraries: geometry (already used), drawing (for polygon tools if needed), places (for autocomplete / place search future features).
+       IMPORTANT: Keep billing enabled and ensure referrer restrictions include http://localhost:* and your production domain.
+       If you prefer to inject via --dart-define instead of editing this file, remove this tag and rely on the dynamic loader.
+  -->
+  <script>
+    // Optional: guard to avoid double-loading if this file is edited multiple times.
+    if (!window.__gmRequested) {
+      window.__gmRequested = true;
+    }
+    // init callback sets a flag used only for debugging; the app logic polls google.maps directly.
+    function initGmApi() { window.__gmLoaded = true; console.log('Google Maps JS API loaded'); }
+  </script>
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=REMOVED_GOOGLE_API_KEY&libraries=geometry,drawing,places&callback=initGmApi"
+    async defer></script>
+</head>
+
+<body>
+  <!-- Hidden container for reCAPTCHA widget -->
+  <div id="recaptcha-container"></div>
+
+  <!-- reCAPTCHA v3 for Phone Authentication (invisible) -->
+  <!-- Site key: 6LfxAkQsAAAAAK2pNVBihWw64qOlwUSEnzekfdEw -->
+  <script src="https://www.google.com/recaptcha/api.js?render=explicit" async defer></script>
+
+  <!-- The core Firebase JS SDK is always required and must be listed first -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <!-- Add Firebase products that you want to use -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script>
+    // Your web app's Firebase configuration is configured from firebase_options.dart
+    const firebaseConfig = {
+      apiKey: "REMOVED_GOOGLE_API_KEY",
+      authDomain: "agroai-pro8.firebaseapp.com",
+      databaseURL: "https://agroai-pro8-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "agroai-pro8",
+      storageBucket: "agroai-pro8.firebasestorage.app",
+      messagingSenderId: "535189333622",
+      appId: "1:535189333622:web:fc2890b5645f83f86d6157",
+      measurementId: "G-HJ8Y30S505"
+    };
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+
+</html>

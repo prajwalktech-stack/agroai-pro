@@ -1,0 +1,18 @@
+# 🔐 AgroAI Pro - Release Signing Configuration
+# 
+# IMPORTANT: Do NOT commit this file to version control!
+# Add key.properties to your .gitignore file.
+#
+# Instructions:
+# 1. Generate a release keystore:
+#    keytool -genkey -v -keystore ~/agroai-release-key.jks \
+#      -keyalg RSA -keysize 2048 -validity 10000 \
+#      -alias agroai-key
+#
+# 2. Fill in the values below with your keystore information
+# 3. Rename this file to 'key.properties' (remove .template)
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=agroai-key
+storeFile=/path/to/your/agroai-release-key.jks
