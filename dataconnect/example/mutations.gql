@@ -1,0 +1,154 @@
+# Mutations for AgroAI Pro
+
+# Upsert user profile
+mutation UpsertUserProfile(
+  $username: String!
+  $email: String!
+  $passwordHash: String!
+  $role: String!
+  $displayName: String
+  $profilePictureUrl: String
+  $bio: String
+  $preferredLanguage: String
+  $location: String
+) @auth(level: USER) {
+  user_upsert(
+    data: {
+      id_expr: "auth.uid"
+      username: $username
+      email: $email
+      passwordHash: $passwordHash
+      role: $role
+      displayName: $displayName
+      profilePictureUrl: $profilePictureUrl
+      bio: $bio
+      preferredLanguage: $preferredLanguage
+      location: $location
+      createdAt_expr: "request.time"
+    }
+  )
+}
+
+# Create a crop entry
+mutation CreateCrop(
+  $name: String!
+  $type: String!
+  $description: String
+  $idealGrowingConditions: String
+  $commonDiseases: String
+) @auth(
+  level: USER
+  insecureReason: "Crop table in this example schema has no owner/user field for auth.uid scoping."
+) {
+  crop_insert(
+    data: {
+      name: $name
+      type: $type
+      description: $description
+      idealGrowingConditions: $idealGrowingConditions
+      commonDiseases: $commonDiseases
+      createdAt_expr: "request.time"
+    }
+  )
+}
+
+# Record farm activity
+mutation RecordFarmActivity(
+  $activityType: String!
+  $activityDate: Date!
+  $cropId: UUID
+  $livestockId: UUID
+  $description: String
+  $notes: String
+  $quantity: Float
+  $unit: String
+) @auth(level: USER) {
+  farmActivity_insert(
+    data: {
+      activityType: $activityType
+      activityDate: $activityDate
+      userId_expr: "auth.uid"
+      cropId: $cropId
+      livestockId: $livestockId
+      description: $description
+      notes: $notes
+      quantity: $quantity
+      unit: $unit
+      createdAt_expr: "request.time"
+    }
+  )
+}
+
+# Save disease detection result
+mutation SaveDiseaseDetection(
+  $imageUrl: String!
+  $detectedDisease: String!
+  $confidenceScore: Float!
+  $detectionDate: Date!
+  $cropId: UUID!
+  $recommendedTreatment: String
+  $notes: String
+) @auth(level: USER) {
+  diseaseDetection_insert(
+    data: {
+      imageUrl: $imageUrl
+      detectedDisease: $detectedDisease
+      confidenceScore: $confidenceScore
+      detectionDate: $detectionDate
+      userId_expr: "auth.uid"
+      cropId: $cropId
+      recommendedTreatment: $recommendedTreatment
+      notes: $notes
+      createdAt_expr: "request.time"
+    }
+  )
+}
+
+# Create marketplace listing
+mutation CreateMarketListing(
+  $title: String!
+  $description: String!
+  $category: String!
+  $price: Float!
+  $currency: String!
+  $status: String!
+  $imageUrls: [String!]
+  $location: String
+  $contactInfo: String
+) @auth(level: USER) {
+  marketListing_insert(
+    data: {
+      title: $title
+      description: $description
+      category: $category
+      price: $price
+      currency: $currency
+      status: $status
+      userId_expr: "auth.uid"
+      listedDate_expr: "request.time"
+      imageUrls: $imageUrls
+      location: $location
+      contactInfo: $contactInfo
+    }
+  )
+}
+
+# Create forum post
+mutation CreateForumPost(
+  $title: String!
+  $content: String!
+  $parentPostId: UUID
+  $tags: [String!]
+) @auth(level: USER) {
+  forumPost_insert(
+    data: {
+      title: $title
+      content: $content
+      userId_expr: "auth.uid"
+      parentPostId: $parentPostId
+      postDate_expr: "request.time"
+      createdAt_expr: "request.time"
+      tags: $tags
+    }
+  )
+}

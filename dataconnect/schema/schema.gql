@@ -1,0 +1,79 @@
+type User @table {
+  username: String!
+  email: String!
+  passwordHash: String!
+  role: String!
+  createdAt: Timestamp!
+  displayName: String
+  profilePictureUrl: String
+  bio: String
+  preferredLanguage: String
+  location: String
+}
+
+type Crop @table {
+  name: String!
+  type: String!
+  createdAt: Timestamp!
+  description: String
+  idealGrowingConditions: String
+  commonDiseases: String
+}
+
+type Livestock @table {
+  name: String!
+  type: String!
+  createdAt: Timestamp!
+  description: String
+  healthStatus: String
+  owner: User
+}
+
+type FarmActivity @table {
+  activityType: String!
+  activityDate: Date!
+  createdAt: Timestamp!
+  user: User!
+  crop: Crop
+  livestock: Livestock
+  description: String
+  notes: String
+  quantity: Float
+  unit: String
+}
+
+type DiseaseDetection @table {
+  imageUrl: String!
+  detectedDisease: String!
+  confidenceScore: Float!
+  detectionDate: Date!
+  createdAt: Timestamp!
+  user: User!
+  crop: Crop!
+  recommendedTreatment: String
+  notes: String
+}
+
+type MarketListing @table {
+  title: String!
+  description: String!
+  category: String!
+  price: Float!
+  currency: String!
+  listedDate: Timestamp!
+  status: String!
+  user: User!
+  imageUrls: [String]
+  location: String
+  contactInfo: String
+}
+
+type ForumPost @table {
+  title: String!
+  content: String!
+  postDate: Timestamp!
+  createdAt: Timestamp!
+  user: User!
+  parentPost: ForumPost
+  tags: [String]
+}

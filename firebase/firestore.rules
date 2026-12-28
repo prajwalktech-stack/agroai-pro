@@ -1,0 +1,1307 @@
+// Production rules - restrict access and enforce per-user ownership
+// Rules aligned with role_features_config.dart - only connected features are allowed
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ========== ROLE-BASED USER COLLECTIONS ==========
+    // Organized by actual connected features per role
+    
+    // ========== FARMER ROLE - 28 CONNECTED FEATURES ==========
+    
+    // Farmer profiles - farmers collection
+    match /farmers/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+      
+      // Core Features
+      match /login_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow create: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /photos/{photoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_growth_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: ai_chatbot (AIAssistant Category)
+      match /chatbot_conversations/{conversationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: ai_disease_detection (AIAssistant Category)
+      match /disease_detections/{detectionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /diagnosis_history/{diagnosisId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: crop_advisory (CropManagement Category)
+      match /selected_crops/{cropId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /crop_insights/{insightId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: cultivation_tips (CropManagement Category)
+      match /cultivation_plans/{planId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: pests_and_diseases (CropManagement Category)
+      match /pest_disease_info/{infoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: pests_diseases_alerts (CropManagement Category)
+      match /pest_alerts/{alertId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: field_management (FieldManagement Category)
+      match /fields/{fieldId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /field_activities/{activityId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: fertilizer_calculator (FieldManagement Category)
+      match /fertilizer_calculations/{calculationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: profit_estimator (FieldManagement Category)
+      match /profit_estimates/{estimateId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: growth_dashboard (Analytics Category)
+      match /growth_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: soil_health (Analytics Category)
+      match /soil_tests/{testId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /soil_analysis/{analysisId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: pest_forecasting (Analytics Category)
+      match /pest_forecasts/{forecastId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: weather_intelligence (Analytics Category)
+      match /weather_data/{weatherId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /weather_alerts/{alertId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /spraying_conditions/{conditionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: agri_store (Marketplace Category)
+      match /store_orders/{orderId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /store_cart/{cartId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /store_favorites/{favoriteId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: finance_insurance (Marketplace Category)
+      match /finance_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /insurance_policies/{policyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: govt_schemes (Marketplace Category)
+      match /bookmarked_schemes/{schemeId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: marketplace (Marketplace Category)
+      match /price_alerts/{alertId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /marketplace_searches/{searchId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: community (Community Category)
+      match /community_posts/{postId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /community_questions/{questionId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: smart_notifications (Community Category)
+      match /notifications/{notificationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /notification_preferences/{prefId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: video_library (Core Category)
+      match /video_watch_history/{videoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /video_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    
+    // ========== STUDENT/RESEARCHER ROLE - 15 CONNECTED FEATURES ==========
+    
+    // Student profiles - students collection
+    match /students/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+      
+      // Core Features
+      match /login_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow create: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /photos/{photoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_growth_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: student_profile (Core Category)
+      match /profile_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /education_details/{detailId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /research_interests/{interestId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: ai_chatbot (AIAssistant Category)
+      match /chatbot_conversations/{conversationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /ai_queries/{queryId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: plant_doctor (AIAssistant Category)
+      match /plant_diagnoses/{diagnosisId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /diagnosis_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: plant_encyclopedia (Education Category)
+      match /plant_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_notes/{noteId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_search_history/{searchId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: pest_disease_database (Education Category)
+      match /pest_disease_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /pest_disease_notes/{noteId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: knowledge_hub (Education Category)
+      match /saved_articles/{articleId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /learning_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /video_watch_history/{videoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /course_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: study_groups (Community Category)
+      match /study_groups/{groupId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /group_memberships/{membershipId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /group_messages/{messageId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: community (Community Category)
+      match /community_posts/{postId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /community_questions/{questionId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: internships (Education Category)
+      match /internship_applications/{applicationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /saved_internships/{internshipId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: scholarships (Education Category)
+      match /scholarship_applications/{applicationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /saved_scholarships/{scholarshipId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: smart_notifications (Community Category)
+      match /notifications/{notificationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /notification_preferences/{prefId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: student_quiz (Education Category)
+      match /quiz_attempts/{attemptId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /quiz_scores/{scoreId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /quiz_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: student_calendar (Education Category)
+      match /calendar_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /planting_schedules/{scheduleId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /harvest_reminders/{reminderId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: student_video_library (Education Category)
+      match /video_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /video_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /video_playlists/{playlistId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: expert_qa (Community Category)
+      match /expert_questions/{questionId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /expert_answers/{answerId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /saved_questions/{savedId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: offline_mode (Core Category)
+      match /offline_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    
+    // Researcher profiles - researchers collection (deprecated - uses student profile with research tools enabled)
+    match /researchers/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+      
+      // Core Features
+      match /login_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow create: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /photos/{photoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_growth_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // NOTE: Researcher role shares same 15 connected features as Student role
+      // Researcher data stored in students collection with research_tools_enabled flag
+      // Same subcollections apply: chatbot, plant_doctor, plant_encyclopedia, etc.
+    }
+    
+    // ========== HOME GARDENING ROLE - 22 CONNECTED FEATURES ==========
+    
+    // Home Gardener profiles - gardeners collection
+    match /gardeners/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+      
+      // Core Features
+      match /login_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow create: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /photos/{photoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_growth_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: home_dashboard (Core Category)
+      match /dashboard_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /dashboard_statistics/{statId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: my_garden (Core Category)
+      match /my_garden_plants/{plantId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /my_garden_reminders/{reminderId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /garden_journal_entries/{entryId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /watering_schedules/{scheduleId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /watering_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: plant_doctor (AIAssistant Category)
+      match /plant_diagnoses/{diagnosisId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /diagnosis_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /treatment_records/{treatmentId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: community (Community Category)
+      match /community_posts/{postId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /community_comments/{commentId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /community_likes/{likeId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /community_shares/{shareId} {
+        allow read: if request.auth != null;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /garden_connections/{connectionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: all_features_hub (Core Category)
+      match /feature_access_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /favorite_features/{featureId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: gardening_profile (Core Category)
+      match /profile_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /gardening_preferences/{prefId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /garden_achievements/{achievementId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: smart_notifications (Community Category)
+      match /notifications/{notificationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /notification_preferences/{prefId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: ai_chatbot (AIAssistant Category)
+      match /chatbot_conversations/{conversationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /ai_queries/{queryId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: watering_planner (CropManagement Category)
+      match /watering_plans/{planId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /water_consumption/{consumptionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: smart_reminders (CropManagement Category)
+      match /smart_reminders/{reminderId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /reminder_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: garden_journal (CropManagement Category)
+      match /journal_photos/{photoId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /journal_tags/{tagId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: harvest_manager (CropManagement Category)
+      match /harvest_records/{recordId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /harvest_predictions/{predictionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /yield_analysis/{analysisId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: recipe_garden (Education Category)
+      match /saved_recipes/{recipeId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /recipe_collections/{collectionId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: growing_guides (Education Category)
+      match /guide_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /guide_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: plant_library (Education Category)
+      match /plant_favorites/{favoriteId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /plant_search_history/{searchId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: beginner_wizard (Education Category)
+      match /wizard_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /wizard_recommendations/{recommendationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: resource_calculator (Education Category)
+      match /calculator_history/{historyId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /saved_calculations/{calculationId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: advanced_techniques (Education Category)
+      match /technique_bookmarks/{bookmarkId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /technique_progress/{progressId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: garden_analytics (Analytics Category)
+      match /analytics_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /performance_metrics/{metricId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /growth_trends/{trendId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: shopping_assistant (Marketplace Category)
+      match /shopping_lists/{listId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /product_favorites/{favoriteId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      match /purchase_history/{purchaseId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+      
+      // CONNECTED FEATURE: offline_mode (Core Category)
+      match /offline_data/{dataId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    
+    // Legacy User profile documents (kept for backward compatibility)
+    match /users/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow update: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow delete: if request.auth != null && request.auth.token.admin == true;
+      
+      // Login events subcollection - allow authenticated users to create login events
+      match /login_events/{eventId} {
+        allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+        allow create: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Photos subcollection under user
+    match /users/{userId}/photos/{photoId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Plant growth records subcollection under user
+    match /users/{userId}/plant_growth_records/{recordId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || request.auth.token.admin == true);
+      allow write: if request.auth != null && request.auth.uid == userId;
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Public collections (e.g., marketplace) - example read-only for all authenticated
+    match /marketplace/{doc} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Marketplace stores - read for all authenticated users, write for store owners/admins
+    match /marketplace_stores/{storeId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null && 
+        (resource.data.ownerUserId == request.auth.uid || request.auth.token.admin == true);
+      allow delete: if request.auth != null && 
+        (resource.data.ownerUserId == request.auth.uid || request.auth.token.admin == true);
+    }
+
+    // User favorites - only accessible by the owner
+    match /user_favorites/{favoriteId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // User recent searches - only accessible by the owner
+    match /user_recent_searches/{searchId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Community groups - allow authenticated users to read and write
+    match /community_groups/{groupId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      
+      // Messages subcollection - allow authenticated users to read and create messages
+      match /messages/{messageId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null;
+        allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+        allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+      }
+    }
+
+    // Student Community groups - allow authenticated users to read and write
+    match /student_community_groups/{groupId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+      
+      // Messages subcollection - allow authenticated users to read and create messages
+      match /messages/{messageId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null;
+        allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+        allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+      }
+    }
+
+    // Pest detections - per-user collection
+    match /pest_detections/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+      
+      // Detections subcollection
+      match /detections/{detectionId} {
+        allow read: if request.auth != null && request.auth.uid == userId;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Soil tests - per-user collection
+    match /soil_tests/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+      
+      // Tests subcollection
+      match /tests/{testId} {
+        allow read: if request.auth != null && request.auth.uid == userId;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Notifications - per-user collection
+    match /notifications/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+      
+      // Alerts subcollection
+      match /alerts/{alertId} {
+        allow read: if request.auth != null && request.auth.uid == userId;
+        allow write: if request.auth != null && request.auth.uid == userId;
+        allow delete: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // My Garden - plants collection
+    // Allow read/write for all authenticated users
+    // In production, filter by userId in the app code
+    match /my_garden_plants/{plantId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && 
+        request.resource.data.keys().hasAll(['name', 'userId', 'createdAt']);
+      allow update: if request.auth != null && 
+        (resource.data.userId == 'current_user' || 
+         resource.data.userId == request.auth.uid ||
+         !resource.data.keys().hasAll(['userId'])); // Allow if no userId set yet
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || 
+         resource.data.userId == request.auth.uid ||
+         !resource.data.keys().hasAll(['userId'])); // Allow if no userId set yet
+    }
+
+    // My Garden - care logs collection
+    match /my_garden_care_logs/{logId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && 
+        request.resource.data.keys().hasAll(['plantId', 'action', 'timestamp', 'userId']);
+      allow update: if request.auth != null && 
+        (resource.data.userId == 'current_user' || 
+         resource.data.userId == request.auth.uid);
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || 
+         resource.data.userId == request.auth.uid);
+    }
+
+    // Plant Doctor - diagnoses collection
+    match /plant_doctor_diagnoses/{diagnosisId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null && 
+        (resource.data.userId == 'current_user' || resource.data.userId == request.auth.uid);
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || resource.data.userId == request.auth.uid);
+    }
+
+    // Plant Doctor - statistics
+    match /plant_doctor_statistics/{doc} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+    }
+
+    // Plant Doctor - community cases
+    match /plant_doctor_community_cases/{caseId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || resource.data.userId == request.auth.uid);
+    }
+
+    // Garden Community - posts
+    match /garden_community_posts/{postId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || resource.data.userId == request.auth.uid);
+      
+      // Comments subcollection
+      match /comments/{commentId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null;
+        allow update: if request.auth != null;
+        allow delete: if request.auth != null;
+      }
+    }
+
+    // Garden Community - questions
+    match /garden_community_questions/{questionId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null && 
+        (resource.data.userId == 'current_user' || resource.data.userId == request.auth.uid);
+      
+      // Comments subcollection
+      match /comments/{commentId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null;
+        allow update: if request.auth != null;
+        allow delete: if request.auth != null;
+      }
+    }
+
+    // Garden Community - tips
+    match /garden_community_tips/{tipId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Garden Community - challenges
+    match /garden_community_challenges/{challengeId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Home Gardening - user profiles
+    match /home_gardening_profiles/{userId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null && 
+        (resource.data.userId == request.auth.uid || !exists(/databases/$(database)/documents/home_gardening_profiles/$(userId)));
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Home Gardening - activity logs
+    match /home_gardening_activity/{activityId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Home Gardening - user connections
+    match /home_gardening_user_connections/{connectionId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Gardening Weather Data - per-user weather snapshots
+    match /gardening_weather_data/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && userId == request.auth.uid;
+    }
+
+    // ========== NEW REAL-TIME FEATURES COLLECTIONS ==========
+
+    // Smart Reminders - per-user reminders
+    match /my_garden_reminders/{reminderId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Reminder Statistics - per-user stats
+    match /reminder_statistics/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Reminder Completions - per-user completion logs
+    match /reminder_completions/{completionId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // User Settings
+    match /user_settings/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Weather Data
+    match /weather_data/{dataId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null;
+    }
+
+    // Recipe Garden - recipes
+    match /recipe_garden_recipes/{recipeId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Recipe Garden - meal plan
+    match /recipe_garden_meal_plan/{mealId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Recipe Garden - community recipes (public)
+    match /recipe_garden_community/{recipeId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Recipe Garden - statistics
+    match /recipe_garden_statistics/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Recipe Garden - cooking history
+    match /recipe_garden_cooking_history/{historyId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Plant Library - statistics
+    match /plant_library_stats/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Plant Library - bookmarks
+    match /plant_library_bookmarks/{bookmarkId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Plant Library - reviews
+    match /plant_library_reviews/{reviewId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Watering Planner - schedules
+    match /watering_schedules/{scheduleId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Watering Planner - history
+    match /watering_history/{historyId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Watering Statistics
+    match /watering_statistics/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Watering Product Recommendations - AI-generated product suggestions
+    match /watering_product_recommendations/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Garden Journal - entries
+    match /garden_journal_entries/{entryId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Harvest Management - records
+    match /harvest_records/{recordId} {
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      allow update: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Harvest Management - storage tips (public, but allow likes)
+    match /harvest_storage_tips/{tipId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update: if request.auth != null;
+      allow delete: if request.auth != null;
+    }
+
+    // Default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,97 @@
+# Queries for AgroAI Pro
+
+query GetMyProfile @auth(level: USER) {
+  users(where: { id: { eq_expr: "auth.uid" } }) {
+    id
+    username
+    email
+    displayName
+    role
+    profilePictureUrl
+    bio
+    preferredLanguage
+    location
+    createdAt
+  }
+}
+
+query ListCrops($limit: Int) @auth(
+  level: USER
+  insecureReason: "Crop table in this example schema has no owner/user field for auth.uid scoping."
+) {
+  crops(limit: $limit) {
+    id
+    name
+    type
+    description
+    idealGrowingConditions
+    commonDiseases
+    createdAt
+  }
+}
+
+query ListMyFarmActivities($limit: Int) @auth(level: USER) {
+  farmActivities(where: { userId: { eq_expr: "auth.uid" } }, limit: $limit) {
+    id
+    activityType
+    activityDate
+    description
+    notes
+    quantity
+    unit
+    crop {
+      name
+      type
+    }
+    createdAt
+  }
+}
+
+query ListMyDiseaseDetections($limit: Int) @auth(level: USER) {
+  diseaseDetections(where: { userId: { eq_expr: "auth.uid" } }, limit: $limit, orderBy: [{ detectionDate: DESC }]) {
+    id
+    imageUrl
+    detectedDisease
+    confidenceScore
+    detectionDate
+    recommendedTreatment
+    crop {
+      name
+      type
+    }
+    notes
+    createdAt
+  }
+}
+
+query ListMarketplace($category: String, $limit: Int) @auth(level: USER) {
+  marketListings(where: { userId: { eq_expr: "auth.uid" }, category: { eq: $category }, status: { eq: "active" } }, limit: $limit, orderBy: [{ listedDate: DESC }]) {
+    id
+    title
+    description
+    category
+    price
+    currency
+    imageUrls
+    location
+    listedDate
+    user {
+      displayName
+      username
+    }
+  }
+}
+
+query ListForumPosts($limit: Int) @auth(level: USER) {
+  forumPosts(where: { userId: { eq_expr: "auth.uid" }, parentPostId: { eq: null } }, limit: $limit, orderBy: [{ postDate: DESC }]) {
+    id
+    title
+    content
+    postDate
+    tags
+    user {
+      displayName
+      username
+    }
+  }
+}

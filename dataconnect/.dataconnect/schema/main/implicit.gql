@@ -1,0 +1,78 @@
+extend type Crop {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "Crop", purpose: IMPLICIT_KEY_FIELD)
+}
+extend type DiseaseDetection {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "DiseaseDetection", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `DiseaseDetection`.`crop`. It must match the value of `Crop`.`id`. See `@ref` for how to customize it.
+  """
+  cropId: UUID! @fdc_generated(from: "DiseaseDetection.crop", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `DiseaseDetection`.`user`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  userId: UUID! @fdc_generated(from: "DiseaseDetection.user", purpose: IMPLICIT_REF_FIELD)
+}
+extend type FarmActivity {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "FarmActivity", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `FarmActivity`.`crop`. It must match the value of `Crop`.`id`. See `@ref` for how to customize it.
+  """
+  cropId: UUID @fdc_generated(from: "FarmActivity.crop", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `FarmActivity`.`livestock`. It must match the value of `Livestock`.`id`. See `@ref` for how to customize it.
+  """
+  livestockId: UUID @fdc_generated(from: "FarmActivity.livestock", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `FarmActivity`.`user`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  userId: UUID! @fdc_generated(from: "FarmActivity.user", purpose: IMPLICIT_REF_FIELD)
+}
+extend type ForumPost {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "ForumPost", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `ForumPost`.`parentPost`. It must match the value of `ForumPost`.`id`. See `@ref` for how to customize it.
+  """
+  parentPostId: UUID @fdc_generated(from: "ForumPost.parentPost", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `ForumPost`.`user`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  userId: UUID! @fdc_generated(from: "ForumPost.user", purpose: IMPLICIT_REF_FIELD)
+}
+extend type Livestock {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "Livestock", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `Livestock`.`owner`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  ownerId: UUID @fdc_generated(from: "Livestock.owner", purpose: IMPLICIT_REF_FIELD)
+}
+extend type MarketListing {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "MarketListing", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `MarketListing`.`user`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  userId: UUID! @fdc_generated(from: "MarketListing.user", purpose: IMPLICIT_REF_FIELD)
+}
+extend type User {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "User", purpose: IMPLICIT_KEY_FIELD)
+}

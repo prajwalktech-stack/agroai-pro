@@ -1,0 +1,373 @@
+extend type Query {
+  """
+  ✨ Look up a single `Crop` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  crop(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Crop_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Crop_FirstRow
+  ): Crop @fdc_generated(from: "Crop", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `DiseaseDetection` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  diseaseDetection(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: DiseaseDetection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: DiseaseDetection_FirstRow
+  ): DiseaseDetection @fdc_generated(from: "DiseaseDetection", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `FarmActivity` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  farmActivity(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: FarmActivity_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FarmActivity_FirstRow
+  ): FarmActivity @fdc_generated(from: "FarmActivity", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `ForumPost` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  forumPost(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: ForumPost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ForumPost_FirstRow
+  ): ForumPost @fdc_generated(from: "ForumPost", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `Livestock` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  livestock(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Livestock_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Livestock_FirstRow
+  ): Livestock @fdc_generated(from: "Livestock", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `MarketListing` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  marketListing(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: MarketListing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: MarketListing_FirstRow
+  ): MarketListing @fdc_generated(from: "MarketListing", purpose: QUERY_SINGLE)
+  """
+  ✨ Look up a single `User` based on `id`, `key` or `first` and return selected fields (or `null` if not found).
+  """
+  user(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+  ): User @fdc_generated(from: "User", purpose: QUERY_SINGLE)
+  """
+  ✨ List `Crop` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  crops(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Crop_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Crop_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Crop_Having
+  ): [Crop!]! @fdc_generated(from: "Crop", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `DiseaseDetection` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  diseaseDetections(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: DiseaseDetection_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [DiseaseDetection_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: DiseaseDetection_Having
+  ): [DiseaseDetection!]! @fdc_generated(from: "DiseaseDetection", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `FarmActivity` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  farmActivities(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: FarmActivity_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [FarmActivity_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: FarmActivity_Having
+  ): [FarmActivity!]! @fdc_generated(from: "FarmActivity", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `ForumPost` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  forumPosts(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: ForumPost_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [ForumPost_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: ForumPost_Having
+  ): [ForumPost!]! @fdc_generated(from: "ForumPost", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `Livestock` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  livestocks(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: Livestock_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [Livestock_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: Livestock_Having
+  ): [Livestock!]! @fdc_generated(from: "Livestock", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `MarketListing` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  marketListings(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: MarketListing_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [MarketListing_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: MarketListing_Having
+  ): [MarketListing!]! @fdc_generated(from: "MarketListing", purpose: QUERY_MULTIPLE)
+  """
+  ✨ List `User` objects in the table and return selected fields, optionally filtered by `where` conditions
+  """
+  users(
+    """
+    Filter condition to narrow down the query results.
+    """
+    where: User_Filter
+
+    """
+    Order the query results by specific fields.
+    """
+    orderBy: [User_Order!]
+
+    """
+    Number of rows to skip before starting to return the results.
+    """
+    offset: Int
+
+    """
+    Maximum number of rows to return (defaults to 100 rows).
+    """
+    limit: Int = 100
+
+    """
+    Set to true to return distinct results.
+    """
+    distinct: Boolean = false
+
+    """
+    Filter condition to apply to the groups of aggregate queries.
+    """
+    having: User_Having
+  ): [User!]! @fdc_generated(from: "User", purpose: QUERY_MULTIPLE)
+}

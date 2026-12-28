@@ -1,0 +1,25 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "agroai-pro8",
+                    "appId": "1:535189333622:android:cde82061828e47366d6157",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "agroai-pro8",
+                    "configurations": {
+                        "android": "1:535189333622:android:cde82061828e47366d6157",
+                        "ios": "1:535189333622:ios:ca8eea2c1b4718b76d6157",
+                        "macos": "1:535189333622:ios:ca8eea2c1b4718b76d6157",
+                        "web": "1:535189333622:web:e4c8f5b3a2d1c9f16d6157",
+                        "windows": "1:535189333622:web:e4c8f5b3a2d1c9f16d6157"
+                    }
+                }
+            }
+        }
+    }
+}

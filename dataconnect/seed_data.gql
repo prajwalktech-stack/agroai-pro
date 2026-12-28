@@ -1,0 +1,104 @@
+mutation SeedDatabase @auth(level: USER) {
+  user_upsertMany(data: [
+    {
+      id: "123e4567-e89b-12d3-a456-426614174000",
+      displayName: "Alice Smith",
+      email: "alice.smith@example.com",
+      role: "farmer"
+    },
+    {
+      id: "89ab01cd-23ef-4567-890a-bcdef0123456",
+      displayName: "Bob Johnson",
+      email: "bob.johnson@example.com",
+      role: "researcher"
+    }
+  ])
+  studyGroup_upsertMany(data: [
+    {
+      id: "2345f678-9abc-34de-f012-34567890abcd",
+      name: "Advanced Crop Science",
+      topic: "Crop Science",
+      creatorId: "89ab01cd-23ef-4567-890a-bcdef0123456"
+    },
+    {
+      id: "9012ghij-klmn-56op-qr78-stuvw9012xyz",
+      name: "Sustainable Livestock",
+      topic: "Livestock Management",
+      creatorId: "123e4567-e89b-12d3-a456-426614174000"
+    }
+  ])
+  crop_upsertMany(data: [
+    {
+      id: "34cd56ef-789a-bcde-f012-34567890abcd",
+      farmerId: "123e4567-e89b-12d3-a456-426614174000",
+      name: "Organic Wheat",
+      cropType: "Wheat",
+      plantingDate: "2024-03-01"
+    },
+    {
+      id: "45ef67gh-890a-bcde-f012-34567890abcd",
+      farmerId: "123e4567-e89b-12d3-a456-426614174000",
+      name: "Heirloom Tomatoes",
+      cropType: "Tomatoes",
+      plantingDate: "2024-04-15"
+    }
+  ])
+  livestock_upsertMany(data: [
+    {
+      id: "56gh78ij-9abc-de01-2345-6789abcdef01",
+      farmerId: "123e4567-e89b-12d3-a456-426614174000",
+      species: "Dairy Cow",
+      breed: "Holstein",
+      count: 25
+    },
+    {
+      id: "67ij89kl-abcd-ef23-4567-89abcdef0123",
+      farmerId: "123e4567-e89b-12d3-a456-426614174000",
+      species: "Chickens",
+      breed: "Rhode Island Red",
+      count: 100
+    }
+  ])
+  plant_upsertMany(data: [
+    {
+      id: "78kl90mn-bcde-f012-3456-789abcdef0123",
+      gardenerId: "123e4567-e89b-12d3-a456-426614174000",
+      name: "Rose",
+      plantSpecies: "Rosa",
+      plantingDate: "2024-05-01"
+    },
+    {
+      id: "89mn01op-def0-1234-5678-9abcdef012345",
+      gardenerId: "123e4567-e89b-12d3-a456-426614174000",
+      name: "Lavender",
+      plantSpecies: "Lavandula",
+      plantingDate: "2024-05-15"
+    }
+  ])
+  researchPublication_upsertMany(data: [
+    {
+      id: "90op12qr-ef01-2345-6789-abcdef012345",
+      researcherId: "89ab01cd-23ef-4567-890a-bcdef0123456",
+      title: "Impact of Climate Change",
+      content: "Research on climate change.",
+      publishedDate: "2023-12-01"
+    },
+    {
+      id: "01qr23st-f012-3456-789a-bcdef01234567",
+      researcherId: "89ab01cd-23ef-4567-890a-bcdef0123456",
+      title: "Sustainable Farming Practices",
+      content: "Research on sustainable farming.",
+      publishedDate: "2024-01-15"
+    }
+  ])
+  membership_upsertMany(data: [
+    {
+      userId: "123e4567-e89b-12d3-a456-426614174000",
+      studyGroupId: "9012ghij-klmn-56op-qr78-stuvw9012xyz"
+    },
+    {
+      userId: "89ab01cd-23ef-4567-890a-bcdef0123456",
+      studyGroupId: "2345f678-9abc-34de-f012-34567890abcd"
+    }
+  ])
+}

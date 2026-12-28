@@ -1,0 +1,786 @@
+extend type Mutation {
+  """
+  ✨ Insert a single `Crop` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  crop_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Crop_Data!
+  ): Crop_KeyOutput! @fdc_generated(from: "Crop", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `DiseaseDetection` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  diseaseDetection_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: DiseaseDetection_Data!
+  ): DiseaseDetection_KeyOutput! @fdc_generated(from: "DiseaseDetection", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `FarmActivity` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  farmActivity_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: FarmActivity_Data!
+  ): FarmActivity_KeyOutput! @fdc_generated(from: "FarmActivity", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `ForumPost` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  forumPost_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: ForumPost_Data!
+  ): ForumPost_KeyOutput! @fdc_generated(from: "ForumPost", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Livestock` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  livestock_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Livestock_Data!
+  ): Livestock_KeyOutput! @fdc_generated(from: "Livestock", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `MarketListing` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  marketListing_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: MarketListing_Data!
+  ): MarketListing_KeyOutput! @fdc_generated(from: "MarketListing", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `User` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert `Crop` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  crop_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Crop_Data!]!
+  ): [Crop_KeyOutput!]! @fdc_generated(from: "Crop", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `DiseaseDetection` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  diseaseDetection_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [DiseaseDetection_Data!]!
+  ): [DiseaseDetection_KeyOutput!]! @fdc_generated(from: "DiseaseDetection", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `FarmActivity` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  farmActivity_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [FarmActivity_Data!]!
+  ): [FarmActivity_KeyOutput!]! @fdc_generated(from: "FarmActivity", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `ForumPost` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  forumPost_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [ForumPost_Data!]!
+  ): [ForumPost_KeyOutput!]! @fdc_generated(from: "ForumPost", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Livestock` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  livestock_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Livestock_Data!]!
+  ): [Livestock_KeyOutput!]! @fdc_generated(from: "Livestock", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `MarketListing` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  marketListing_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [MarketListing_Data!]!
+  ): [MarketListing_KeyOutput!]! @fdc_generated(from: "MarketListing", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `User` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert or update a single `Crop` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Crop`.
+  """
+  crop_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Crop_Data!
+  ): Crop_KeyOutput! @fdc_generated(from: "Crop", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `DiseaseDetection` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `DiseaseDetection`.
+  """
+  diseaseDetection_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: DiseaseDetection_Data!
+  ): DiseaseDetection_KeyOutput! @fdc_generated(from: "DiseaseDetection", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `FarmActivity` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `FarmActivity`.
+  """
+  farmActivity_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: FarmActivity_Data!
+  ): FarmActivity_KeyOutput! @fdc_generated(from: "FarmActivity", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `ForumPost` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ForumPost`.
+  """
+  forumPost_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: ForumPost_Data!
+  ): ForumPost_KeyOutput! @fdc_generated(from: "ForumPost", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Livestock` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Livestock`.
+  """
+  livestock_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Livestock_Data!
+  ): Livestock_KeyOutput! @fdc_generated(from: "Livestock", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `MarketListing` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `MarketListing`.
+  """
+  marketListing_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: MarketListing_Data!
+  ): MarketListing_KeyOutput! @fdc_generated(from: "MarketListing", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `User` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update `Crop` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Crop`.
+  """
+  crop_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Crop_Data!]!
+  ): [Crop_KeyOutput!]! @fdc_generated(from: "Crop", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `DiseaseDetection` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `DiseaseDetection`.
+  """
+  diseaseDetection_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [DiseaseDetection_Data!]!
+  ): [DiseaseDetection_KeyOutput!]! @fdc_generated(from: "DiseaseDetection", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `FarmActivity` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `FarmActivity`.
+  """
+  farmActivity_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [FarmActivity_Data!]!
+  ): [FarmActivity_KeyOutput!]! @fdc_generated(from: "FarmActivity", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `ForumPost` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `ForumPost`.
+  """
+  forumPost_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [ForumPost_Data!]!
+  ): [ForumPost_KeyOutput!]! @fdc_generated(from: "ForumPost", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Livestock` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Livestock`.
+  """
+  livestock_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Livestock_Data!]!
+  ): [Livestock_KeyOutput!]! @fdc_generated(from: "Livestock", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `MarketListing` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `MarketListing`.
+  """
+  marketListing_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [MarketListing_Data!]!
+  ): [MarketListing_KeyOutput!]! @fdc_generated(from: "MarketListing", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `User` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Update a single `Crop` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Crop` or `null` if not found.
+  """
+  crop_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Crop_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Crop_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Crop_Data!
+  ): Crop_KeyOutput @fdc_generated(from: "Crop", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `DiseaseDetection` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `DiseaseDetection` or `null` if not found.
+  """
+  diseaseDetection_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: DiseaseDetection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: DiseaseDetection_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: DiseaseDetection_Data!
+  ): DiseaseDetection_KeyOutput @fdc_generated(from: "DiseaseDetection", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `FarmActivity` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `FarmActivity` or `null` if not found.
+  """
+  farmActivity_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: FarmActivity_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FarmActivity_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: FarmActivity_Data!
+  ): FarmActivity_KeyOutput @fdc_generated(from: "FarmActivity", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `ForumPost` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `ForumPost` or `null` if not found.
+  """
+  forumPost_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: ForumPost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ForumPost_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: ForumPost_Data!
+  ): ForumPost_KeyOutput @fdc_generated(from: "ForumPost", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Livestock` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Livestock` or `null` if not found.
+  """
+  livestock_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Livestock_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Livestock_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Livestock_Data!
+  ): Livestock_KeyOutput @fdc_generated(from: "Livestock", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `MarketListing` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `MarketListing` or `null` if not found.
+  """
+  marketListing_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: MarketListing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: MarketListing_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: MarketListing_Data!
+  ): MarketListing_KeyOutput @fdc_generated(from: "MarketListing", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `User` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `User` or `null` if not found.
+  """
+  user_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: User_Data!
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update `Crop` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  crop_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Crop_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Crop_Data!
+  ): Int! @fdc_generated(from: "Crop", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `DiseaseDetection` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  diseaseDetection_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: DiseaseDetection_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: DiseaseDetection_Data!
+  ): Int! @fdc_generated(from: "DiseaseDetection", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `FarmActivity` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  farmActivity_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: FarmActivity_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: FarmActivity_Data!
+  ): Int! @fdc_generated(from: "FarmActivity", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `ForumPost` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  forumPost_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: ForumPost_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: ForumPost_Data!
+  ): Int! @fdc_generated(from: "ForumPost", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Livestock` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  livestock_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Livestock_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Livestock_Data!
+  ): Int! @fdc_generated(from: "Livestock", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `MarketListing` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  marketListing_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: MarketListing_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: MarketListing_Data!
+  ): Int! @fdc_generated(from: "MarketListing", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `User` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  user_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: User_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: User_Data!
+  ): Int! @fdc_generated(from: "User", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Delete a single `Crop` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  crop_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Crop_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Crop_FirstRow
+  ): Crop_KeyOutput @fdc_generated(from: "Crop", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `DiseaseDetection` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  diseaseDetection_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: DiseaseDetection_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: DiseaseDetection_FirstRow
+  ): DiseaseDetection_KeyOutput @fdc_generated(from: "DiseaseDetection", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `FarmActivity` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  farmActivity_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: FarmActivity_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: FarmActivity_FirstRow
+  ): FarmActivity_KeyOutput @fdc_generated(from: "FarmActivity", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `ForumPost` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  forumPost_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: ForumPost_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: ForumPost_FirstRow
+  ): ForumPost_KeyOutput @fdc_generated(from: "ForumPost", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Livestock` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  livestock_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Livestock_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Livestock_FirstRow
+  ): Livestock_KeyOutput @fdc_generated(from: "Livestock", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `MarketListing` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  marketListing_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: MarketListing_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: MarketListing_FirstRow
+  ): MarketListing_KeyOutput @fdc_generated(from: "MarketListing", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `User` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  user_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete `Crop` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  crop_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Crop_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Crop", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `DiseaseDetection` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  diseaseDetection_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: DiseaseDetection_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "DiseaseDetection", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `FarmActivity` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  farmActivity_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: FarmActivity_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "FarmActivity", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `ForumPost` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  forumPost_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: ForumPost_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "ForumPost", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Livestock` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  livestock_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Livestock_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Livestock", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `MarketListing` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  marketListing_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: MarketListing_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "MarketListing", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `User` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  user_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: User_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "User", purpose: DELETE_MULTIPLE)
+}
